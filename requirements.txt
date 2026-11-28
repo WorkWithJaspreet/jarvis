@@ -1,0 +1,23 @@
+langchain>=1.0,<2
+langgraph>=1.0,<2
+langgraph-checkpoint-sqlite
+# langchain-anthropic # and/or langchain-openai, langchain-google-genai
+# langchain-openai
+# langchain-google-genai
+langchain-ollama
+langchain-groq
+langchain-community # FAISS wrapper
+langchain-huggingface # local embeddings
+sentence-transformers
+faiss-cpu
+playwright
+ddgs
+tenacity
+apscheduler>=3.10,<4
+sqlalchemy>=2.0
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+pytest
+httpx

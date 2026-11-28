@@ -1,0 +1,375 @@
+
+# ============================================================
+# JARVIS - AUTONOMOUS AI AGENT
+# Python | LangChain | LangGraph | FastAPI | Ollama
+# ============================================================
+
+
+# ------------------------------------------------------------
+# 1. ENVIRONMENT VARIABLES & SECRETS
+# ------------------------------------------------------------
+
+.env
+.env.*
+!.env.example
+!.env.template
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+
+secrets/
+credentials/
+config/secrets.*
+
+# API keys and local credentials
+.streamlit/secrets.toml
+
+
+# ------------------------------------------------------------
+# 2. PYTHON VIRTUAL ENVIRONMENTS
+# ------------------------------------------------------------
+
+.venv/
+venv/
+env/
+ENV/
+virtualenv/
+.python-version.local
+
+# Conda
+.conda/
+conda-meta/
+
+
+# ------------------------------------------------------------
+# 3. PYTHON CACHE & COMPILED FILES
+# ------------------------------------------------------------
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+*.so
+*.pyd
+*.dll
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+.dmypy.json
+.pyright/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+nosetests.xml
+junit.xml
+
+
+# ------------------------------------------------------------
+# 4. BUILD & DISTRIBUTION
+# ------------------------------------------------------------
+
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+
+MANIFEST
+*.manifest
+
+
+# ------------------------------------------------------------
+# 5. JUPYTER & NOTEBOOKS
+# ------------------------------------------------------------
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+
+# ------------------------------------------------------------
+# 6. IDEs & EDITORS
+# ------------------------------------------------------------
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+.project
+.pydevproject
+.settings/
+
+# Keep shared VS Code configuration if needed
+# !.vscode/extensions.json
+# !.vscode/settings.json
+
+
+# ------------------------------------------------------------
+# 7. OPERATING SYSTEM FILES
+# ------------------------------------------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.DocumentRevisions-V100/
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+
+# ------------------------------------------------------------
+# 8. OLLAMA & LOCAL AI MODELS
+# ------------------------------------------------------------
+
+# Ollama model storage
+.ollama/
+ollama_models/
+models/
+model_cache/
+
+# Common local model formats
+*.gguf
+*.ggml
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.onnx
+*.h5
+*.keras
+*.model
+
+# Hugging Face cache
+.cache/huggingface/
+huggingface/
+transformers_cache/
+
+# Torch cache
+.cache/torch/
+
+# Sentence Transformers
+.cache/torch/sentence_transformers/
+
+
+# ------------------------------------------------------------
+# 9. VECTOR DATABASES & EMBEDDING STORAGE
+# ------------------------------------------------------------
+
+# ChromaDB
+chroma_db/
+chroma/
+.chroma/
+
+# FAISS
+faiss_index/
+faiss_indexes/
+*.faiss
+*.index
+
+# LanceDB
+.lancedb/
+
+# Qdrant
+qdrant_storage/
+
+# Milvus
+milvus_data/
+
+# Weaviate
+weaviate_data/
+
+# General vector database persistence
+vector_db/
+vector_store/
+vector_stores/
+embeddings_db/
+embedding_cache/
+
+
+# ------------------------------------------------------------
+# 10. JARVIS WORKSPACE & GENERATED FILES
+# ------------------------------------------------------------
+
+# Files created by Jarvis during tool execution
+workspace/
+
+# Generated output
+generated/
+outputs/
+output/
+artifacts/
+temp/
+tmp/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+
+# Generated reports and exports
+reports/generated/
+exports/
+
+
+# ------------------------------------------------------------
+# 11. MEMORY & CONVERSATION HISTORY
+# ------------------------------------------------------------
+
+# Agent memory
+memory/
+memories/
+long_term_memory/
+short_term_memory/
+
+# Conversation history
+conversations/
+chat_history/
+conversation_history/
+sessions/
+
+# Persistent agent state
+agent_state/
+checkpoints/
+checkpointer/
+*.sqlite
+*.sqlite3
+*.db
+
+# NOTE:
+# If you intentionally use SQLite as part of your application,
+# consider allowing a dedicated database file instead.
+
+
+# ------------------------------------------------------------
+# 12. LOGS & DEBUG OUTPUT
+# ------------------------------------------------------------
+
+logs/
+*.log
+*.log.*
+log/
+debug.log
+error.log
+access.log
+
+# Process IDs
+*.pid
+*.seed
+
+
+# ------------------------------------------------------------
+# 13. TESTING & TEMPORARY TEST DATA
+# ------------------------------------------------------------
+
+.pytest_cache/
+.tox/
+.nox/
+.hypothesis/
+
+test-results/
+test-reports/
+coverage/
+
+# Generated test data
+tests/output/
+tests/temp/
+tests/fixtures/generated/
+
+
+# ------------------------------------------------------------
+# 14. FASTAPI / SERVER RUNTIME
+# ------------------------------------------------------------
+
+uvicorn.log
+gunicorn.log
+
+# Runtime sockets
+*.sock
+
+# PID files
+uvicorn.pid
+gunicorn.pid
+
+
+# ------------------------------------------------------------
+# 15. DOCKER & CONTAINER LOCAL DATA
+# ------------------------------------------------------------
+
+# Local volumes and generated container data
+docker-data/
+volumes/
+.docker/
+
+# Keep Dockerfile, docker-compose.yml and .dockerignore tracked.
+
+
+# ------------------------------------------------------------
+# 16. PACKAGE MANAGER & LOCK FILE TEMPORARIES
+# ------------------------------------------------------------
+
+# Poetry
+poetry.toml
+
+# Pipenv local environment
+Pipfile.lock.local
+
+# uv cache
+.uv/
+
+# General package caches
+.pip-cache/
+.cache/pip/
+
+
+# ------------------------------------------------------------
+# 17. ENVIRONMENT-SPECIFIC CONFIGURATION
+# ------------------------------------------------------------
+
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local
+
+# Local config overrides
+config.local.py
+settings.local.py
+
+
+# ------------------------------------------------------------
+# 18. GENERATED DOCUMENTATION & STATIC ASSETS
+# ------------------------------------------------------------
+
+# Generated documentation builds
+site/
+docs/_build/
+
+# Generated frontend assets, if applicable
+node_modules/
+.next/
+.nuxt/
+dist/
